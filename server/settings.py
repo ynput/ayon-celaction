@@ -55,6 +55,7 @@ class CelActionSettings(BaseSettingsModel):
         title="Color Management (ImageIO)"
     )
     workfile: WorkfileModel = SettingsField(
+        default_factory=WorkfileModel,
         title="Workfile"
     )
     publish: PublishPluginsModel = SettingsField(
