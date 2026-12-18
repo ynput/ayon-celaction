@@ -19,7 +19,7 @@ class CollectCelactionInstances(pyblish.api.ContextPlugin):
         current_file = context.data["currentFile"]
         staging_dir = os.path.dirname(current_file)
         scene_file = os.path.basename(current_file)
-        version = context.data["version"]
+        version = context.data.get("version")
 
         folder_entity = context.data["folderEntity"]
 
